@@ -3,10 +3,6 @@ export const courseNavigation = [
     title: "Tweening Basics",
     lessons: [
       {
-        title: "GSAP Object: Tweens and Timelines",
-        href: "/gsap-3-express/tweening-basics/tweens-and-timelines",
-      },
-      {
         title: "Basic Tween",
         href: "/gsap-3-express/tweening-basics/basic-tween",
       },
@@ -37,6 +33,15 @@ export const courseNavigation = [
       {
         title: "transformOrigin",
         href: "/gsap-3-express/tweening-basics/transformorigin",
+      },
+    ],
+  },
+  {
+    title: "Timelines",
+    lessons: [
+      {
+        title: "Basic Timeline Intro",
+        href: "/gsap-3-express/timelines/basic-timeline-intro",
       },
     ],
   },
