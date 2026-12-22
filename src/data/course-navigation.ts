@@ -14,6 +14,10 @@ export const courseNavigation = [
         title: "from() and fromTo()",
         href: "/gsap-3-express/tweening-basics/from-and-fromto",
       },
+      {
+        title: "Special Property: Delay and Repeat",
+        href: "/gsap-3-express/tweening-basics/delay-and-repeat",
+      },
     ],
   },
 ] as const;
