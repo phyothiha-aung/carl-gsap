@@ -43,6 +43,10 @@ export const courseNavigation = [
         title: "Basic Timeline Intro",
         href: "/gsap-3-express/timelines/basic-timeline-intro",
       },
+      {
+        title: "Basic Timeline Position",
+        href: "/gsap-3-express/timelines/basic-timeline-position",
+      },
     ],
   },
 ] as const;
