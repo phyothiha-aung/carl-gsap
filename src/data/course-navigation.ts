@@ -22,6 +22,10 @@ export const courseNavigation = [
         title: "Special Property: Ease",
         href: "/gsap-3-express/tweening-basics/ease",
       },
+      {
+        title: "Special Property: Stagger",
+        href: "/gsap-3-express/tweening-basics/stagger",
+      },
     ],
   },
 ] as const;
