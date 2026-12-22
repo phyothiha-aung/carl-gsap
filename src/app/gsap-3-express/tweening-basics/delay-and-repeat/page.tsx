@@ -6,7 +6,7 @@ import { useGSAP } from "@gsap/react";
 import { useRef } from "react";
 import gsap from "gsap";
 
-const FromAndFromTo = () => {
+const DelayAndRepeat = () => {
   const container = useRef<HTMLDivElement>(null);
   useGSAP(
     () => {
@@ -23,4 +23,4 @@ const FromAndFromTo = () => {
   );
 };
 
-export default FromAndFromTo;
+export default DelayAndRepeat;

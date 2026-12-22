@@ -18,6 +18,10 @@ export const courseNavigation = [
         title: "Special Property: Delay and Repeat",
         href: "/gsap-3-express/tweening-basics/delay-and-repeat",
       },
+      {
+        title: "Special Property: Ease",
+        href: "/gsap-3-express/tweening-basics/ease",
+      },
     ],
   },
 ] as const;
