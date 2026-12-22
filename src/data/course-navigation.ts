@@ -34,6 +34,10 @@ export const courseNavigation = [
         title: "Why from() Tweens Glitch and Stop Working!",
         href: "/gsap-3-express/tweening-basics/from-tweens-glitch",
       },
+      {
+        title: "transformOrigin",
+        href: "/gsap-3-express/tweening-basics/transformorigin",
+      },
     ],
   },
 ] as const;
