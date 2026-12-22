@@ -53,4 +53,21 @@ export const courseNavigation = [
       },
     ],
   },
+  {
+    title: "Animated Buttons: Hover Effects",
+    lessons: [
+      {
+        title: "Simple Rollover / Hover Effects",
+        href: "/gsap-3-express/animated-buttoms-hover-effects/simple-rollover-hover-effects",
+      },
+      {
+        title: "Rollover / Hover Effects for Multiple Elements",
+        href: "/gsap-3-express/animated-buttoms-hover-effects/rollover-hover-effects-for-multiple-elements",
+      },
+      {
+        title: "Constant Hover Pulse with Smooth Reset",
+        href: "/gsap-3-express/animated-buttoms-hover-effects/constant-hover-pulse-with-smooth-reset",
+      },
+    ],
+  },
 ] as const;
