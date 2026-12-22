@@ -4,7 +4,7 @@ import { navigationCards } from "@/data/navigation";
 export default function Home() {
   return (
     <main className="min-h-screen bg-ink bg-home-glow px-[clamp(24px,8vw,112px)] py-[clamp(48px,10vw,128px)] text-text-primary">
-      <header className="mx-auto mb-16 max-w-[680px]">
+      <header className="mx-auto mb-16 max-w-170">
         <p className="text-xs font-bold tracking-[0.16em] text-accent">
           CARL GSAP
         </p>
@@ -22,7 +22,7 @@ export default function Home() {
       >
         {navigationCards.map((card) => (
           <Link
-            className="flex min-h-[260px] flex-col rounded-2xl border border-border-subtle bg-card-sheen bg-surface p-7 transition-[border-color,transform,background-color] duration-200 hover:-translate-y-1 hover:border-accent/55 focus-visible:-translate-y-1 focus-visible:border-accent/55 focus-visible:outline-none motion-reduce:transition-none motion-reduce:hover:translate-y-0 motion-reduce:focus-visible:translate-y-0"
+            className="flex min-h-65 flex-col rounded-2xl border border-border-subtle bg-card-sheen bg-surface p-7 transition-[border-color,transform,background-color] duration-200 hover:-translate-y-1 hover:border-accent/55 focus-visible:-translate-y-1 focus-visible:border-accent/55 focus-visible:outline-none motion-reduce:transition-none motion-reduce:hover:translate-y-0 motion-reduce:focus-visible:translate-y-0"
             href={card.href}
             key={card.href}
           >

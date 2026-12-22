@@ -4,7 +4,7 @@ export const courseNavigation = [
     lessons: [
       {
         title: "GSAP Object: Tweens and Timelines",
-        href: "/gsap-3-express/tweening-basics/gsap-object-tweens-and-timelines",
+        href: "/gsap-3-express/tweening-basics/tweens-and-timelines",
       },
       {
         title: "Basic Tween",
