@@ -47,6 +47,10 @@ export const courseNavigation = [
         title: "Basic Timeline Position",
         href: "/gsap-3-express/timelines/basic-timeline-position",
       },
+      {
+        title: "Timeline Control and Labels",
+        href: "/gsap-3-express/timelines/timeline-control-and-labels",
+      },
     ],
   },
 ] as const;
