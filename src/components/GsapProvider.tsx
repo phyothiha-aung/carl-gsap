@@ -2,9 +2,10 @@
 
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
+import { GSDevTools } from "gsap/GSDevTools";
 import type { ReactNode } from "react";
 
-gsap.registerPlugin(useGSAP);
+gsap.registerPlugin(useGSAP, GSDevTools);
 
 interface GsapProviderProps {
   children: ReactNode;

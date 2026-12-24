@@ -70,4 +70,21 @@ export const courseNavigation = [
       },
     ],
   },
+  {
+    title: "Final Project",
+    lessons: [
+      {
+        title: "Basic Animation",
+        href: "/gsap-3-express/final-project/basic-animation",
+      },
+      {
+        title: "Timeline Defaults and GSDevTools",
+        href: "/gsap-3-express/final-project/timeline-defaults",
+      },
+      {
+        title: "Remove Flash of Un-styled Content (FOUC)",
+        href: "/gsap-3-express/final-project/remove-fouc",
+      },
+    ],
+  },
 ] as const;
