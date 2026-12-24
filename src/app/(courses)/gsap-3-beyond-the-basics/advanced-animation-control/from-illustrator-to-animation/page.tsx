@@ -1,5 +1,7 @@
 "use client";
-import { useRef } from "react";
+import { useGSAP } from "@gsap/react";
+import gsap from "gsap";
+import { useRef, useState } from "react";
 
 // #nav div{
 //   align-self:center;
@@ -28,9 +30,34 @@ import { useRef } from "react";
 
 const FromIllustratorToAnimation = () => {
   const container = useRef<HTMLDivElement>(null);
+  const [label, setLabel] = useState<"play" | "pause">("pause");
+
+  useGSAP(
+    () => {
+      const pause = container.current?.querySelector("#pause");
+      const animation = gsap.to("#herman", {
+        duration: 6,
+        ease: "none",
+        motionPath: {
+          path: "#motionpath",
+          align: "#herman",
+        },
+        onComplete: () => setLabel("play"),
+      });
+
+      pause?.addEventListener("click", () => {
+        animation.paused(!animation.paused());
+        if (animation.progress() == 1) {
+          animation.restart();
+        }
+        setLabel(animation.paused() ? "play" : "pause");
+      });
+    },
+    { scope: container },
+  );
 
   return (
-    <main ref={container}>
+    <main ref={container} className="">
       <svg
         xmlns="http://www.w3.org/2000/svg"
         xmlSpace="preserve"
@@ -185,7 +212,12 @@ const FromIllustratorToAnimation = () => {
       </svg>
 
       <div id="nav">
-        <button id="pause">pause</button>
+        <button
+          id="pause"
+          className="rounded-xl bg-yellow-400 text-gray-900 w-20 py-1 capitalize mt-5 block mx-auto"
+        >
+          {label}
+        </button>
       </div>
     </main>
   );
