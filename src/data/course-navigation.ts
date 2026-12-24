@@ -87,7 +87,6 @@ export const courseNavigation = [
       },
     ],
   },
-
   {
     title: "Keyframes",
     lessons: [
@@ -106,6 +105,19 @@ export const courseNavigation = [
       {
         title: "Challenge 2: Wrap Around",
         href: "/gsap-3-express/keyframes/wrap-around",
+      },
+    ],
+  },
+  {
+    title: "Bonus Timeline Lessons",
+    lessons: [
+      {
+        title: "Hole Jumper Part 1",
+        href: "/gsap-3-express/bonus-timeline-lessons/hole-jumper-part-1",
+      },
+      {
+        title: "Hole Jumper Part 2",
+        href: "/gsap-3-express/bonus-timeline-lessons/hole-jumper-part-2",
       },
     ],
   },
