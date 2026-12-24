@@ -87,4 +87,25 @@ export const courseNavigation = [
       },
     ],
   },
+  {
+    title: "BONUS: Beginner Text Effects",
+    lessons: [
+      {
+        title: "Typewriter Effect with TextPlugin",
+        href: "/gsap-3-express/bonus-beginner-text-effects/typewriter-effect-with-textplugin",
+      },
+      {
+        title: "Getting Started with SplitText",
+        href: "/gsap-3-express/bonus-beginner-text-effects/getting-started-with-splittext",
+      },
+      {
+        title: "SplitText Word by Word",
+        href: "/gsap-3-express/bonus-beginner-text-effects/splittext-word-by-word",
+      },
+      {
+        title: "SplitText Line by Line",
+        href: "/gsap-3-express/bonus-beginner-text-effects/splittext-line-by-line",
+      },
+    ],
+  },
 ] as const;
