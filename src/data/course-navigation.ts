@@ -152,6 +152,10 @@ export const courseNavigation = {
           title: "From Illustrator to Animation",
           href: "/gsap-3-beyond-the-basics/advanced-animation-control/from-illustrator-to-animation",
         },
+        {
+          title: "Getter Setter Methods",
+          href: "/gsap-3-beyond-the-basics/advanced-animation-control/getter-setter-methods",
+        },
       ],
     },
   ],
