@@ -87,24 +87,25 @@ export const courseNavigation = [
       },
     ],
   },
+
   {
-    title: "BONUS: Beginner Text Effects",
+    title: "Keyframes",
     lessons: [
       {
-        title: "Typewriter Effect with TextPlugin",
-        href: "/gsap-3-express/bonus-beginner-text-effects/typewriter-effect-with-textplugin",
+        title: "Percentage-Based Keyframes",
+        href: "/gsap-3-express/keyframes/percentage-based-keyframes",
       },
       {
-        title: "Getting Started with SplitText",
-        href: "/gsap-3-express/bonus-beginner-text-effects/getting-started-with-splittext",
+        title: "Benefits and Downsides",
+        href: "/gsap-3-express/keyframes/benefits-downsides-and-challenges",
       },
       {
-        title: "SplitText Word by Word",
-        href: "/gsap-3-express/bonus-beginner-text-effects/splittext-word-by-word",
+        title: "Challenge 1: Scale and Rotate",
+        href: "/gsap-3-express/keyframes/scale-and-rotate",
       },
       {
-        title: "SplitText Line by Line",
-        href: "/gsap-3-express/bonus-beginner-text-effects/splittext-line-by-line",
+        title: "Challenge 2: Wrap Around",
+        href: "/gsap-3-express/keyframes/wrap-around",
       },
     ],
   },
