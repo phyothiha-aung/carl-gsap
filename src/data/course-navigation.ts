@@ -156,6 +156,10 @@ export const courseNavigation = {
           title: "Getter Setter Methods",
           href: "/gsap-3-beyond-the-basics/advanced-animation-control/getter-setter-methods",
         },
+        {
+          title: "Scrub Through an Animation with an HTML Input Slider",
+          href: "/gsap-3-beyond-the-basics/advanced-animation-control/animation-with-an-input-slider",
+        },
       ],
     },
   ],
