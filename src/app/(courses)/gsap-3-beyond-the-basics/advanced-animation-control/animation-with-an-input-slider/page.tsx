@@ -3,7 +3,7 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { useRef, useState } from "react";
 
-const GetterSetterMethods = () => {
+const AnimationWithInputSlider = () => {
   const container = useRef<HTMLDivElement>(null);
   const animation = useRef<gsap.core.Tween | null>(null);
   const sliderRef = useRef<HTMLInputElement | null>(null);
@@ -240,4 +240,4 @@ const GetterSetterMethods = () => {
   );
 };
 
-export default GetterSetterMethods;
+export default AnimationWithInputSlider;
