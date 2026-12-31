@@ -185,6 +185,10 @@ export const courseNavigation = {
           title: "gsap.registerEffect()",
           href: "/gsap-3-beyond-the-basics/beyond-the-docs/gsap-register-effect",
         },
+        {
+          title: "Use clearProps to remove inline styles",
+          href: "/gsap-3-beyond-the-basics/beyond-the-docs/clearprops",
+        },
       ],
     },
   ],
