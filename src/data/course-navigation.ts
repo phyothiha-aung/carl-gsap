@@ -182,8 +182,8 @@ export const courseNavigation = {
           href: "/gsap-3-beyond-the-basics/beyond-the-docs/gsap-util-wrap",
         },
         {
-          title: "Tween progress() of an Animation",
-          href: "/gsap-3-beyond-the-basics/advanced-animation-control/tween-progress-of-an-animation",
+          title: "gsap.registerEffect()",
+          href: "/gsap-3-beyond-the-basics/beyond-the-docs/gsap-register-effect",
         },
       ],
     },
