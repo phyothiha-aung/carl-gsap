@@ -174,8 +174,8 @@ export const courseNavigation = {
           href: "/gsap-3-beyond-the-basics/beyond-the-docs/callbacks",
         },
         {
-          title: "Getter Setter Methods",
-          href: "/gsap-3-beyond-the-basics/advanced-animation-control/getter-setter-methods",
+          title: "killTweensOf()",
+          href: "/gsap-3-beyond-the-basics/beyond-the-docs/killtweensof",
         },
         {
           title: "Scrub Through an Animation with an HTML Input Slider",
